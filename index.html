@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" 
+      rel="stylesheet">
+    <link rel="stylesheet" href="style/headerTop.css">
+    <title>Pellyboy website</title>
+
+    <style>  
+      p {
+        margin: 0;
+      }
+
+      .background-buttons {
+        height: 65px;
+        width: 90%;
+        max-width: 750px;
+        margin: 0 auto;
+        background-color: rgb(249, 249, 249);
+        border: 1px solid rgb(223, 223, 223);
+        border-radius: 50px;
+        box-shadow: -1px 10px 20px rgba(0, 0, 0, 0.1);
+        display: flex;
+        justify-content: flex-start;
+      }
+
+      .header-bottom {
+       height: 100px;
+       padding-bottom: 15px;
+      }
+
+      .header-bottom .background-buttons > div {
+        background-color: #f2efef00;
+        flex: 1 1 0;
+        min-width: 0;
+        border: none;
+        border-radius: 50px;
+        text-align: left;
+        padding-left: 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        transition: background-color 0.2s ease;
+        
+      }
+
+      .header-bottom .background-buttons div:hover {
+        background-color: rgb(227, 227, 227)
+      }
+
+      .header-bottom .background-buttons div button {
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+      }
+
+      .header-bottom .background-buttons div button {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: left;
+        padding-left: 30px;
+        row-gap: 4px;
+        font-size: 12px;
+        font-family: Roboto, Arial, Helvetica, sans-serif;
+      }
+
+      .destination-search {
+        border: none;
+        background-color: transparent;
+        width: 100%;
+        box-sizing: border-box;
+        outline: none;
+        font-size: 12px;
+        font-family: Roboto, Arial, Helvetica, sans-serif;
+      }
+
+      .font, .destination-search::placeholder {
+        font-family: Roboto, Arial, Helvetica, sans-serif;
+        color: rgb(124, 124, 124);
+        font-size: 14px;
+        letter-spacing: 0.25px;
+       
+      }
+
+      ::placeholder {
+       flex: 1;
+      }
+
+
+    
+    </style>
+
+</head>
+<body>
+    <header class="header">
+      <div class="header-top">
+        <div class="header-lefttop">
+          <img class="logo" src="icon/lloo.png" alt="">
+        </div>
+
+        <nav class="header-middletop">
+          <div class="icon-containter"><img class="homes-icon" 
+            src="icon/homes.png" alt="">
+            <div>Homes</div>
+          </div>
+          <div class="icon-containter"><img class="experiences-icon" src="
+           icon/experience.png" alt="">
+            <div>Experiences</div>
+            <div class="new">NEW</div>
+          </div>
+          <div class="icon-containter"><img class="services-icon" 
+            src="icon/service.png" alt="">
+            <div>Services</div>
+            <div class="newW">NEW</div>
+          </div>
+        </nav>
+
+        <div class="header-righttop">
+          <div class="become-host">Become a host</div>
+          <button class="global-icon-button"><img class="global-icon" 
+            src="icon/global.png" alt=""></button>
+          <button class="menu-icon-button"><img class="menu-icon" 
+            src="icon/menu.png" alt=""></button>
+        </div>
+      </div>
+
+      <div class="header-bottom">
+        <div class="background-buttons">
+          <div>
+            <button class="destination-button">
+              <p>Where</p>
+              <input class="destination-search" type="text" 
+               placeholder="Search destinations">
+            </button>
+          </div>
+          <div>
+            <button class="date-button">
+              <p>When</p> <p class="font">Add dates</p>
+            </button>
+          </div>
+          <div>
+            <button class="guest-button">
+              <p>Who</p> <p class="font">Add guests</p>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+</body>
+</html>

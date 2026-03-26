@@ -1,0 +1,139 @@
+ body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Roboto', Arial, Helvetica, sans-serif;
+        letter-spacing: 0.25px;
+      }
+
+      .header { 
+        background-color: rgba(0, 0, 0, 0.029);
+        height: 200px;
+        border-bottom: 2px solid rgb(227, 227, 227);
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+      }
+
+      .logo {
+        width: 120px;
+      }
+
+      .homes-icon {
+        width: 48px;
+      }
+
+      .icon-containter {
+        display: flex;
+        height: 52px;
+        box-sizing: border-box;
+        align-items: center;
+        column-gap: 10px;
+        position: relative;
+        padding-bottom: 0px;
+      }
+
+      .header-middletop .icon-containter:first-child::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 3px;
+        background-color: black;
+        border-radius: 999px;
+        bottom: -3px;
+      }
+
+      .header-middletop 
+      .icon-containter:not(:first-child) > div:not(.new):not(.newW) {
+        color: rgb(102, 102, 102);
+      }
+
+      .new, .newW {
+        background: linear-gradient(180deg, #5f96ea 0%, #0b1320 50%, #3761ae 100%);
+        color: white;
+        font-size: 8px;
+        font-weight: 500;
+        text-shadow: 0px 2.5px 1.5px rgba(255, 255, 255, 0.2);
+        padding: 3px 6px;
+        border-radius: 10px 10px 10px 2px;
+        position: absolute;
+        top: -3px;
+        right: 55px;
+        box-shadow: 1px 4px 5px rgba(0, 0, 0, 0.3);
+        border: 1px solid rgba(9, 31, 62, 0.6);
+      }
+
+      .newW {
+        right: 33px;
+      }
+
+      .experiences-icon {
+        width: 40px;
+      }
+
+      .services-icon {
+        width: 48px;
+      }
+
+      .become-host {
+        margin-right: 12px;
+      }
+
+      .global-icon {
+        width: 17px;
+      }
+      .menu-icon {
+        width: 30px;
+      }
+
+      .global-icon-button,
+      .menu-icon-button {
+        background-color: rgb(234, 233, 233);
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .header-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-left: 35px;
+        padding-right: 35px;
+        font-size: 14px;
+        font-weight: 450;
+        height: 100px;
+        padding-bottom: 15px;
+      }
+
+      .header-lefttop {
+        display: flex;
+        align-items: center;
+        margin-right: 90px;
+      }
+
+      .header-middletop {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        column-gap: 40px;
+      }
+
+      .header-righttop {
+        display: flex;
+        align-items: center;
+        column-gap: 13px;
+        justify-content: center;        
+      }
+
+      @media (max-width: 768px) {
+        .header-righttop {
+          display: none;
+        }
+      }
